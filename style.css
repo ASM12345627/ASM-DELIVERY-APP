@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f7;color:#162033;font-family:Arial,Helvetica,sans-serif;padding-bottom:75px}
+.top{position:sticky;top:0;z-index:10;background:#0b1730;color:#fff;padding:13px 15px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px #0003}
+.brand{display:flex;align-items:center;gap:9px}.aarohiLogo{width:52px;height:42px;object-fit:contain}.brandWords{min-width:0}.brandMain{font-size:13px;font-weight:800;letter-spacing:.3px}.brandSub{font-size:10px;opacity:.8;margin-top:3px}.brandPanel{display:flex;align-items:center;gap:12px}.voltasLogo{width:92px;height:58px;object-fit:cover;border-radius:8px}.white{color:#dbeafe}
+.bell{font-size:22px;position:relative}.bell span{position:absolute;right:-8px;top:-7px;background:#e11d48;color:#fff;border-radius:20px;font-size:10px;padding:3px 5px}
+main{max-width:680px;margin:auto;padding:10px}
+.card{background:#fff;border-radius:15px;padding:15px;margin:11px 0;box-shadow:0 3px 14px #0b173012}
+.hero{background:linear-gradient(135deg,#0b1730,#203a67);color:#fff}
+.appTitle{font-size:22px;font-weight:900}.date{font-size:13px;opacity:.85;margin-top:4px}.driverLine{margin-top:12px;font-size:13px}
+.sectionHead{display:flex;justify-content:space-between;align-items:center}h2{font-size:16px;margin:0 0 12px}.pill{background:#e2e8f0;border-radius:20px;padding:5px 9px;font-size:11px}
+.party{border:2px solid #2563eb;background:#eff6ff;border-radius:12px;padding:13px}.party h3{margin:0 0 7px;font-size:19px}.party p{margin:5px 0;font-size:13px}.small{font-size:11px;color:#64748b}
+.stop{display:flex;gap:10px;align-items:flex-start;border:1px solid #dbe3ee;border-radius:11px;padding:10px;margin:7px 0}.num{min-width:28px;height:28px;border-radius:50%;background:#0b1730;color:#fff;text-align:center;padding-top:7px;font-size:12px;font-weight:bold}.stop b{font-size:14px}.status{font-size:11px;margin-top:3px}.done{color:#087f5b}.route{color:#2563eb}.pending{color:#64748b}.danger{color:#b91c1c}
+button{width:100%;border:0;border-radius:9px;padding:11px;margin-top:7px;font-size:14px;font-weight:700}.primary{background:#2563eb;color:#fff}.green{background:#059669;color:#fff}.orange{background:#c2410c;color:#fff}.secondary{background:#e2e8f0;color:#172033}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.grid2>div{background:#f8fafc;border-radius:9px;padding:10px}.label{display:block;color:#64748b;font-size:10px;margin-bottom:4px}
+.orderBanner{background:#fef3c7;color:#92400e;border-radius:10px;padding:10px;margin-top:10px;font-weight:700}.hidden{display:none}
+.historyFilter{display:grid;grid-template-columns:1fr 120px;gap:7px}.historyFilter input{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:10px 0}.stats div{background:#f8fafc;border-radius:9px;padding:10px;text-align:center}.stats b{display:block;font-size:20px}.stats span{font-size:10px;color:#64748b}
+.historyRow{border-bottom:1px solid #e5e7eb;padding:9px 0;font-size:12px}
+label{display:block;font-size:12px;margin:8px 0}label input{margin-right:6px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #dbe3ee;display:flex;z-index:20}.bottom button{margin:0;border-radius:0;background:#fff;color:#172033;font-size:12px}
+@media(min-width:700px){.bottom{max-width:680px;margin:auto}}
